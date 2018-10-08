@@ -6,17 +6,46 @@ Here I organize all the Python3 coding files that I've learned.
 2. ex2.py: Comments and Pound Characters
 3. ex3.py: Numbers and Math
 4. ex4.py: Variables and Names
-ex5.py: More Variables and Printing
-ex6.py: Strings and Text
-ex7.py: More Printing
-ex8.py: Printing, Printing
-ex9.py: Printing, Printing, Printing
-ex10.py: What was that?
-ex11.py: Asking Questions
-ex12.py: Prompting People
-ex13.py: Parameters, Unpacking, Variables
-ex14.py: Prompting and Passing
-ex15.py: Reading Files
-ex16.py: Reading and Writing Files
-ex17.py: More Files
-ex18.py: Names, Variables, Code, Functions
+5. ex5.py: More Variables and Printing
+6. ex6.py: Strings and Text
+7. ex7.py: More Printing
+8. ex8.py: Printing, Printing
+9. ex9.py: Printing, Printing, Printing
+10. ex10.py: What was that?
+11. ex11.py: Asking Questions
+12. ex12.py: Prompting People
+13. ex13.py: Parameters, Unpacking, Variables
+14. ex14.py: Prompting and Passing
+15. ex15.py: Reading Files
+16. ex16.py: Reading and Writing Files
+17. ex17.py: More Files
+18. ex18.py: Names, Variables, Code, Functions
+19. ex19.py: Functions and Variables
+20. ex20.py: Functions and Files
+21. ex21.py: Functions Can Return Something
+22. ex22.py: What Do You Know So Far?
+23. ex23.py: Strings, Bytes, and Character Encodings
+24. ex24.py: More Practice
+25. ex25.py: Even More Practice
+26. ex28.py: Boolean Practice
+27. ex29.py: What If
+28. ex30.py: Else and If
+29. ex31.py: Making Decisions
+30. ex32.py: Loops and Lists
+31. ex33.py: While Loops
+32. ex35.py: Branches and Functions
+33. ex36.py: Designing and Debugging
+34. ex38.py: Doing Things to Lists
+35. ex39.py: Dictionaries
+36. ex40.py: Modules, Classes, and Objects
+37. ex41.py: Learning to Speak Object-Oriented
+38. ex42.py: Is-A, Has-A, Objects, and Classes
+39. ex43.py: Basic Object-Oriented Analysis and Design
+40. ex44.py: Inheritance versus Composition
+41. ex45.py: You Make a Game
+42. ex47.py: Automated Testing
+43. ex48.py: Advanced User Input
+44. ex49.py: Making Sentences
+45. ex50.py: Your first Website
+46. ex51.py: Getting input from a Browser
+47. ex52.py: The Start of Your Web Game
